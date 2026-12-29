@@ -308,15 +308,8 @@ public class LivestockModify {
             Method method = Mob.class.getDeclaredMethod("getAmbientSound");
             method.setAccessible(true);
             return (SoundEvent) method.invoke(mob);
-        } catch (Exception e1) {
-            try {
-                // 難読化環境 (ビルド後 / obfuscated) の場合（バニラの中間名）
-                Method method = Mob.class.getDeclaredMethod("m_7515_");
-                method.setAccessible(true);
-                return (SoundEvent) method.invoke(mob);
-            } catch (Exception e2) {
-                return null;
-            }
+        } catch (Exception e) {
+            return null;
         }
     }
 

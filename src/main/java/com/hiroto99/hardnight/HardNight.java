@@ -9,6 +9,7 @@ import com.hiroto99.hardnight.register.ModMobEffects;
 import com.hiroto99.hardnight.client.renderer.FrozenZombieHorseRenderer;
 import com.hiroto99.hardnight.client.renderer.FrozenZombieRenderer;
 import com.hiroto99.hardnight.client.renderer.ZombieFishingHookRenderer;
+import com.hiroto99.windowslib.WindowsLib;
 import com.hiroto99.windowslib.datagen.AutoDataGenProvider;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.entity.GhastRenderer;
@@ -41,7 +42,7 @@ public class HardNight {
 		ModEntities.init(modEventBus);
 		ModMobEffects.init(modEventBus);
 
-		AutoDataGenProvider.register("com.hiroto99.hardnight");
+		WindowsLib.register("com.hiroto99.hardnight");
 
 		NeoForge.EVENT_BUS.register(new ModEvents());
 

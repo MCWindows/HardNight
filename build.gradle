@@ -63,6 +63,10 @@ neoForge {
 
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+
+            def username = "Player" + java.util.UUID.randomUUID().toString().replace("-", "").substring(0, 10)
+
+            programArguments.addAll('--username', username)
         }
 
         clientAuth {
@@ -153,9 +157,9 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 
     // API Mods
-    // implementation 'com.github.hiroto99:windowslib:87ee0f9869'
+    implementation 'com.github.hiroto99:windowslib:e2ad246656'
     // implementation 'com.github.hiroto99:windowslib:26.1.2-v1.0.5'
-    implementation(files("libs/windowslib-1.0.5.jar"))
+    // implementation(files("libs/windowslib-1.0.5.jar"))
 
     api "org.reflections:reflections:0.10.2"
     jarJar "org.reflections:reflections:0.10.2"
